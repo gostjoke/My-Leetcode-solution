@@ -1,0 +1,14 @@
+// 2026/12/06
+class Solution:
+    def checkString(self, s: str) -> bool:
+        if "a" not in s:
+            return True
+        b_appear = False
+        for i in s:
+            if i == "b":
+                b_appear = True
+            if b_appear:
+                if i == "a":
+                    return False
+        return True
+                
